@@ -1,0 +1,148 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  background: #1e1e2f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.chat-container {
+  width: 100%;
+  max-width: 480px;
+  background: #27293d;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 90vh;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.chat-header {
+  background: #3b3f5c;
+  padding: 16px 20px;
+  text-align: center;
+}
+
+.chat-header h1 {
+  font-size: 20px;
+  color: #ffffff;
+}
+
+.chat-header p {
+  font-size: 13px;
+  color: #b4b7d6;
+  margin-top: 4px;
+}
+
+.chat-box {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.message {
+  max-width: 80%;
+  padding: 10px 14px;
+  border-radius: 14px;
+  font-size: 14px;
+  line-height: 1.4;
+  word-wrap: break-word;
+}
+
+.message.user {
+  align-self: flex-end;
+  background: #6c5ce7;
+  color: white;
+  border-bottom-right-radius: 4px;
+}
+
+.message.bot {
+  align-self: flex-start;
+  background: #3b3f5c;
+  color: #e0e0f0;
+  border-bottom-left-radius: 4px;
+}
+
+.message.loading {
+  align-self: flex-start;
+  background: #3b3f5c;
+  color: #9a9ac0;
+  font-style: italic;
+}
+
+.suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 0 16px 10px;
+}
+
+.chip {
+  background: #3b3f5c;
+  color: #cfd1ee;
+  border: none;
+  border-radius: 20px;
+  padding: 6px 12px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.chip:hover {
+  background: #6c5ce7;
+  color: white;
+}
+
+.chat-input-area {
+  display: flex;
+  padding: 12px;
+  background: #22243a;
+  gap: 8px;
+}
+
+#user-input {
+  flex: 1;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 20px;
+  background: #3b3f5c;
+  color: white;
+  font-size: 14px;
+  outline: none;
+}
+
+#user-input::placeholder {
+  color: #9a9ac0;
+}
+
+#send-btn {
+  background: #6c5ce7;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 20px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#send-btn:hover {
+  background: #5a4bd1;
+}
+
+#send-btn:disabled {
+  background: #555;
+  cursor: not-allowed;
+}
